@@ -15,7 +15,12 @@ Dr Maroc provides digital solutions that help healthcare professionals manage th
 - Appointment scheduling and calendar management 
 - Online and in-person consultation management 
 - Patient record organization and follow-up tracking 
-- Service and pricing management 
+- Service and pricing management
+- Settings and preferences management
+- Personalized prescription templates
+- Customizable medical certificate templates
+- Creation and management of diagnosis templates
+- Customizable consultation and clinical note templates
 - Assistant and staff access management 
 - Professional profile management 
 - Patient communication and notifications 
