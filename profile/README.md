@@ -23,40 +23,33 @@ Dr Maroc is a healthcare platform for patients, doctors and health centers in Mo
 ## How it works
 
 ```mermaid
-flowchart TB
-    patient(["Patient"])
+sequenceDiagram
+    actor P as Patient
+    participant D as Dr Maroc
+    actor C as Practice
 
-    subgraph platform["Dr Maroc"]
-        directory["🔎 Directory<br/>doctors and centers"]
-        booking["📅 Online booking"]
-        reviews["⭐ Reviews"]
-        profile["🪪 Public profile<br/>services and fees"]
-        calendar["🗓️ Calendar<br/>and waiting room"]
-        records["📋 Patient records<br/>and prescriptions"]
-        billing["💳 Billing<br/>and payments"]
+    rect rgba(4, 176, 161, 0.12)
+        Note over P,C: 1. Find
+        C->>D: Publishes services, fees and hours
+        P->>D: Searches by specialty and city
+        D-->>P: Doctors and centers, with their profiles
     end
-
-    practice(["Practice<br/>doctors and assistants"])
-
-    patient -- "searches" --> directory
-    patient -- "books" --> booking
-    patient -- "rates a visit" --> reviews
-    directory --> profile
-    reviews --> profile
-    booking --> calendar
-    booking -. "confirmation, reminder" .-> patient
-    calendar --> records
-    records --> billing
-    profile --- practice
-    calendar --- practice
-    records --- practice
-    billing --- practice
-
-    classDef person fill:#0b7369,stroke:#0b7369,color:#ffffff
-    classDef step fill:#ffffff,stroke:#04b0a1,color:#111827
-    class patient,practice person
-    class directory,booking,reviews,profile,calendar,records,billing step
-    style platform fill:#04b0a11a,stroke:#04b0a1
+    rect rgba(4, 176, 161, 0.12)
+        Note over P,C: 2. Book
+        P->>D: Picks a free slot online
+        D->>C: Appointment in the calendar
+        D-->>P: Confirmation, then a reminder
+    end
+    rect rgba(4, 176, 161, 0.12)
+        Note over P,C: 3. Visit
+        P->>C: Comes to the practice
+        C->>D: Waiting room, consultation, prescription
+    end
+    rect rgba(4, 176, 161, 0.12)
+        Note over P,C: 4. After
+        C->>D: Records the payment
+        P->>D: Reviews the visit
+    end
 ```
 
 ## Why Dr Maroc
