@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label=".github">
+  <rect width="128" height="128" rx="28" fill="#111827"/>
+  <rect x="32" y="24" width="64" height="82" rx="8" fill="#f8fafc"/>
+  <rect x="44" y="38" width="12" height="12" rx="3" fill="#111827"/>
+  <rect x="72" y="38" width="12" height="12" rx="3" fill="#111827"/>
+  <rect x="44" y="60" width="12" height="12" rx="3" fill="#111827"/>
+  <rect x="72" y="60" width="12" height="12" rx="3" fill="#111827"/>
+  <path d="M54 106V90a10 10 0 0 1 20 0v16z" fill="#04b0a1"/>
+</svg>
